@@ -1,4 +1,4 @@
-I ran this test app on my 43" AOC G4309VX/D. And in the 6th section, the RGBW Chromaticity. It's OK for RGW, but the Blue has a border like this: 
+I ran the app [VESA DisplayHDR Test](https://www.microsoft.com/store/productId/9NN1GPN70NF3) on my 43" AOC G4309VX/D. And in the 6th section, the RGBW Chromaticity. It's OK for RGW, but the Blue has a border like this: 
 
 <img src="https://raw.githubusercontent.com/eviluess/eviluess.github.io/main/files/blue.jpg" width=400px/>
 
