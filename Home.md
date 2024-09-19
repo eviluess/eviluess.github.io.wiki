@@ -2,5 +2,7 @@ Welcome to the Eviluess' Git Home!
 
 [捐贈](https://github.com/eviluess/eviluess.github.io/wiki/%E6%8D%90%E8%B4%88)
 [Donate](https://github.com/eviluess/eviluess.github.io/wiki/donate)
+[寄付](https://github.com/eviluess/eviluess.github.io/wiki/%E5%AF%84%E4%BB%98)
+
 
 [B站](https://space.bilibili.com/19962437/video) [YouTube](https://www.youtube.com/@eviluessfansy9644) 
